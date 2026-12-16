@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<ntml lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title> Question 5: :first-letter and :first line </title>
+        <style>
+            p {
+                width: 480px;
+                font-size: 18px;
+                line-height: 1.5;
+            }
+
+            p::first-letter {
+                font-size: 300%;
+                font-weight: bold;
+                color: crimson;
+                float: left;
+                margin-right: 8px;
+                line-height: 1;
+            }
+
+            p::first-line {
+                font-weight: bold;
+                text-transform: uppercase;
+                color: darkblue;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <p>
+            Once upon a time in web developement, CSS psuedo-elements made it possible to style parts of a document without adding extra html tags. Notice how the first line stays uppercase even if you resize the browser window.
+        </p>
+    </body>
+
+</ntml>

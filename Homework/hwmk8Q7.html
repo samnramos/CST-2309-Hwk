@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title> Question 7: :checked, :enabled, and :disabled </title>
+
+        <style>
+            body {
+                font-family: system-ui, sans-serif;
+                max-width: 500px;
+                margin: 40px auto;
+                line-height: 1.6;
+            }
+
+            .section {
+                border: 1px solid #ccc;
+                padding: 16px;
+                border-radius: 8px;
+                margin-bottom:s 20px;
+            }
+
+            input[type = "checkbox"]:checked {
+                accent-color: green;
+                transform: scale(1.2);
+            }
+
+            input[type = "text"]:disabled {
+                background-color: #e5e7eb;
+                border: 2px dashed #000000;
+                color: #6b7280;
+                cursor: not-allowed;
+            }
+
+            button:disabled {
+                background-color: #d1d5db;
+                color: #6b7280;
+                border: none;
+                padding: 8px 14px;
+                border-radius: 4px;
+                cursor: not-allowed;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h2> UI State Psuedo-Classes </h2>
+
+        <div class = "section">
+            <h3><code> :checked </code> Example </h3>
+            <input type = "checkbox" id = "task1" checked>
+            <label for = "task1"> Complete CSS assignment </label>
+
+            <input type = "checkbox" id = "task2">
+            <label for = "task2"> Review psuedo-classes </label>
+        </div>
+
+        <div class = "section">
+            <h3><code>:enabled</code> &amp <code> :disabled </code> Example </h3>
+        </div>
+
+        <p> 
+            <label for = "active-input"> Enabled Input: </label><br>
+            <input type = "text" id = "active-input" value = "Editable text">
+        </p>
+
+        <p>
+            <label for = "locked-input"> Disable Input: </label><br>
+            <input type = "text" id = "locked-input" value = "locked text" disabled>
+        </p>
+
+        <button type = "button"> Enabled Button </button>
+        <button type = "button" disable> Disabled Button </button>
+
+    </body>
+</html>
