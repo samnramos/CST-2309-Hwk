@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title> Question 3: Three Responsive Colored Columns </title>
+        <style>
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                font-family: system-ui, sans-serif;
+            }
+
+            .column-container {
+                display: flex;
+                width: 100%;
+                min-height: 100vh;
+            }
+
+            .column {
+                flex: 1;
+                padding: 30px;
+                color: white;
+            }
+
+            .col-left {
+                background-color: #2563eb;
+            }
+
+            .col-middle {
+                background-color: #059669;
+            }
+
+            .col-right {
+                background-color: #d97706;
+            }
+
+        </style>
+    </head>
+
+    <body>
+        <div class = "column-container">
+            <div class = "column col-left">
+                <h2> Column 1 </h2>
+                <p> Resize the browser window horrizontally to watch all three columns automatically grow or shrink in width. </p>
+            </div>
+
+            <div class = "column col-middle">
+                <h2> Column 2 </h2>
+                <p> Because each division uses <code> flex: 1 </code> </p>
+            </div>
+
+            <div class = "column col-left">
+                <h2> Column 3 </h2>
+                <p> This liquid layout adapts smoothly to any screen size without horizontal scrollbars. </p>
+            </div>
+
+        </div>
+    </body>
+</html>
