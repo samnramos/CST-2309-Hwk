@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title> Question 2: TestScore Grade</title>
+    </head>
+    <body>
+        <h2> TestScore Grade Evaluator </h2>
+        <p> Refresh the page to enter a new score. </p>
+
+        <script>
+            const input = prompt("Enter a value for TestScore (0-100)");
+            const TestScore = Number(input);
+            let grade;
+
+            if (input == null || input.trim() === "" || Number.isNan(TestScore)) {
+                alert("Please enter a valid number for TestScore.");
+            } else {
+                if (TestScore >= 90) {
+                    grade = "A";
+                } else if (TestScore >= 80) {
+                    grade = "B";
+                } else if (TestScore >= 70) {
+                    grade = "C";
+                } else if (TestScore >= 60) {
+                    grade = "D";
+                } else {
+                    grade = "F";
+                }
+
+                alert("TestScore: " + TestScore + "\nGrade: " + grade);
+            }
+        </script>
+    </body>
+</html>

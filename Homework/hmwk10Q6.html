@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <meta charset = "UTF-8">
+    <head>
+            <title> Question 6: Max Function </title>
+    </head>
+
+    <body>
+        <h2> Custom <code> Max </code> Function </h2>
+        <p id = "result"></p>
+
+        <script>
+            function Max(a, b) {
+                return a > b ? a : b;
+            }
+
+            const firstValue = 42;
+            const secondValue = 89;
+            const largest = Max(firstValue, secondValue);
+
+            document.getElementById("result").textContent =
+            "Max(" + firstValue + ", " + secondValue + ") = " + largest;
+            alert("The Larger value is: " + largest);
+        </script>
+    </body>
+</html>

@@ -40,8 +40,46 @@
                     z-index: 1;
                 }
 
+                #box2 {
+                    background-color: #3b82f6;
+                    top: 60px;
+                    left: 80px;
+                    z-index: 2;
+                }
 
+                #box3 {
+                    background-color: #10b981;
+                    top: 120px;
+                    left: 160px;
+                    z-index: 3;
+                }
 
             </style>
     </head>
+
+    <body>
+        <h2> Click any colored division to bring it to the top </h2>
+
+        <div class = "stack-area">
+            <div id = "box1" class = "box" onClick = "bringToTop(this)">
+                Dvision 1 (Red) <br><br> Click me to move to the top!
+            </div>
+
+            <div id = "box2" class = "box" onClick = "bringToTop(this)">
+                Dvision 2 (Blued) <br><br> Click me to move to the top!
+            </div>
+
+            <div id = "box3" class = "box" onClick = "bringToTop(this)">
+                Dvision 3 (Green) <br><br> Click me to move to the top!<br>
+            </div>
+
+            <script>
+                let highsestZ = 3;
+
+                function bringToTop(element) {
+                    highsestZ++;
+                    element.style.zIndex = highsestZ;
+                }
+            </script>
+    </body>
 </html>
